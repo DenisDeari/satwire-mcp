@@ -12,7 +12,9 @@ A zero-dependency [Model Context Protocol (MCP)](https://modelcontextprotocol.io
 
 ## Try Online on Glama
 
-You can browse the tools, inspect the quality score, and test this server online using [MCP Inspector](https://glama.ai/mcp/inspector) via the **[SatWire MCP Server listing on Glama](https://glama.ai/mcp/servers/@DenisDeari/satwire-mcp)**.
+[![DenisDeari/satwire-mcp MCP server](https://glama.ai/mcp/servers/DenisDeari/satwire-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DenisDeari/satwire-mcp)
+
+You can browse the server's tools, check its quality score, and test it online using [MCP Inspector](https://glama.ai/mcp/inspector) via the **[SatWire MCP Server listing on Glama](https://glama.ai/mcp/servers/DenisDeari/satwire-mcp)**.
 
 ## Quick Start (Claude Desktop, Cursor, Windsurf, Antigravity)
 
