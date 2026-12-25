@@ -1,0 +1,35 @@
+{
+  "name": "satwire-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for SatWire (satwire.io) — publish permanent Bitcoin OP_RETURN text messages and SHA-256 file timestamps via Lightning or on-chain without an account.",
+  "homepage": "https://satwire.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DenisDeari/satwire-mcp.git"
+  },
+  "license": "MIT",
+  "bin": {
+    "satwire-mcp": "./bin/satwire-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "bitcoin",
+    "lightning-network",
+    "op-return",
+    "timestamping",
+    "proof-of-existence",
+    "blockchain",
+    "satwire"
+  ]
+}
