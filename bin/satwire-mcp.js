@@ -9,7 +9,7 @@
 const readline = require('readline');
 
 const BASE_URL = (process.env.SATWIRE_BASE_URL || 'https://satwire.io').replace(/\/+$/, '');
-const SERVER_INFO = { name: 'satwire-mcp', version: '1.0.0' };
+const SERVER_INFO = { name: 'satwire-mcp', version: '1.1.0' };
 const PROTOCOL_VERSION = '2024-11-05';
 const SERVICE_FEE_SATS = 3000;
 const MIN_FEE_RATE = 2;
@@ -17,15 +17,24 @@ const MIN_FEE_RATE = 2;
 const TOOLS = [
     {
         name: 'satwire_get_limits',
+        title: 'Get SatWire Limits & Pricing Config',
         description: 'Fetch current SatWire (satwire.io) byte limits for text and images, minimum/maximum fee rate (sat/vB), flat service fee (3,000 sats), and Lightning Network availability.',
         inputSchema: {
             type: 'object',
             properties: {},
             additionalProperties: false,
         },
+        annotations: {
+            title: 'Get SatWire Limits & Pricing Config',
+            readOnlyHint: true,
+            destructiveHint: false,
+            idempotentHint: true,
+            openWorldHint: false,
+        },
     },
     {
         name: 'satwire_estimate_price',
+        title: 'Estimate OP_RETURN Price in Sats',
         description: 'Estimate the total cost in satoshis to publish a UTF-8 text message or SHA-256 hex digest in a Bitcoin OP_RETURN output via SatWire, before creating an order.',
         inputSchema: {
             type: 'object',
@@ -55,9 +64,17 @@ const TOOLS = [
             required: ['message'],
             additionalProperties: false,
         },
+        annotations: {
+            title: 'Estimate OP_RETURN Price in Sats',
+            readOnlyHint: true,
+            destructiveHint: false,
+            idempotentHint: true,
+            openWorldHint: false,
+        },
     },
     {
         name: 'satwire_create_order',
+        title: 'Create Bitcoin OP_RETURN Order',
         description: 'Create a real SatWire order on https://satwire.io to permanently publish a message or SHA-256 hash into the Bitcoin blockchain via OP_RETURN. Returns a Lightning BOLT11 invoice or one-off Bitcoin address, exact satoshi amount, and requestId.',
         inputSchema: {
             type: 'object',
@@ -95,9 +112,17 @@ const TOOLS = [
             required: ['message'],
             additionalProperties: false,
         },
+        annotations: {
+            title: 'Create Bitcoin OP_RETURN Order',
+            readOnlyHint: false,
+            destructiveHint: false,
+            idempotentHint: false,
+            openWorldHint: true,
+        },
     },
     {
         name: 'satwire_get_order_status',
+        title: 'Check SatWire Order Status',
         description: 'Poll payment and Bitcoin broadcast status for an existing SatWire requestId. Returns status, opReturnTxId once broadcast, and block explorer / SatWire permalink URLs.',
         inputSchema: {
             type: 'object',
@@ -110,9 +135,17 @@ const TOOLS = [
             required: ['requestId'],
             additionalProperties: false,
         },
+        annotations: {
+            title: 'Check SatWire Order Status',
+            readOnlyHint: true,
+            destructiveHint: false,
+            idempotentHint: true,
+            openWorldHint: false,
+        },
     },
     {
         name: 'satwire_list_public_wall',
+        title: 'List Public On-Chain Messages',
         description: 'List recent public Bitcoin OP_RETURN messages published through SatWire (https://satwire.io/api/wall).',
         inputSchema: {
             type: 'object',
@@ -123,6 +156,13 @@ const TOOLS = [
                 },
             },
             additionalProperties: false,
+        },
+        annotations: {
+            title: 'List Public On-Chain Messages',
+            readOnlyHint: true,
+            destructiveHint: false,
+            idempotentHint: true,
+            openWorldHint: false,
         },
     },
 ];

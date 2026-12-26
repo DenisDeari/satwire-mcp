@@ -16,7 +16,28 @@ A zero-dependency [Model Context Protocol (MCP)](https://modelcontextprotocol.io
 
 You can browse the server's tools, check its quality score, and test it online using [MCP Inspector](https://glama.ai/mcp/inspector) via the **[SatWire MCP Server listing on Glama](https://glama.ai/mcp/servers/DenisDeari/satwire-mcp)**.
 
-## Quick Start (Claude Desktop, Cursor, Windsurf, Antigravity)
+## Quick Start — Option 1: Zero-Install Remote MCP (`https://satwire.io/mcp`)
+
+Connect directly over **Streamable HTTP** with zero install and no authentication:
+
+```bash
+# Claude Code
+claude mcp add --transport http satwire https://satwire.io/mcp
+```
+
+Or in `mcp.json` (Cursor, VS Code, Windsurf, Antigravity):
+
+```json
+{
+  "mcpServers": {
+    "satwire": {
+      "url": "https://satwire.io/mcp"
+    }
+  }
+}
+```
+
+## Quick Start — Option 2: Local Stdio (Claude Desktop, Cursor, Windsurf, Antigravity)
 
 Requires **Node.js 18+** (zero external npm dependencies). Add this to your MCP client configuration:
 
