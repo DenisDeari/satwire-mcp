@@ -9,7 +9,7 @@
 const readline = require('readline');
 
 const BASE_URL = (process.env.SATWIRE_BASE_URL || 'https://satwire.io').replace(/\/+$/, '');
-const SERVER_INFO = { name: 'satwire-mcp', version: '1.1.0' };
+const SERVER_INFO = { name: 'satwire-mcp', version: '1.1.1' };
 const PROTOCOL_VERSION = '2024-11-05';
 const SERVICE_FEE_SATS = 3000;
 const MIN_FEE_RATE = 2;

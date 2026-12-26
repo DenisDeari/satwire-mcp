@@ -1,6 +1,6 @@
 {
   "name": "satwire-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Model Context Protocol (MCP) server for SatWire (satwire.io) — publish permanent Bitcoin OP_RETURN text messages and SHA-256 file timestamps via Lightning or on-chain without an account.",
   "homepage": "https://satwire.io",
   "repository": {

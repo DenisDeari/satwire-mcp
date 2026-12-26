@@ -72,6 +72,7 @@ node ./bin/satwire-mcp.js
 
 ## Links
 
+- **Official MCP Registry:** `io.satwire/satwire` (`https://registry.modelcontextprotocol.io/v0/servers?search=satwire`)
 - **Live service (English):** <https://satwire.io/>
 - **Live service (Deutsch):** <https://satwire.io/de>
 - **What is OP_RETURN?:** <https://satwire.io/what-is-op-return>
